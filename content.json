@@ -1,8 +1,8 @@
 {
-    "title": "Typography Tip Dec 05",
-    "slug": "typography-tip-dec-05",
+    "title": "Typography Tip Dec 06",
+    "slug": "typography-tip-dec-06",
     "tweet": "Check out today's CSS typography tip! #webdesign #css",
     "tip": "To maintain a clean vertical rhythm, always use unitless line-heights in your CSS.",
     "css_snippet": "body {\n  line-height: 1.5;\n}",
-    "date": "December 05, 2026"
+    "date": "December 06, 2026"
 }
